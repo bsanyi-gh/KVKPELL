@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="KVKPELL" info="Adatszolgáltatás az általános forgalmi adóról szóló 2007. évi CXXVII. törvény 129. §-a szerinti partnerellenőrzés eredményeiről" mainDocumentId="KVKPELLA" major="3" minor="0" mukodesiMod="NORMAL" name="KVKPELL kötegelt nyomtatvány" templateType="multi" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="KVKPELL Adatszolgáltatás" webName="KVKPELL" webOnell="false">
+    <Form id="KVKPELLA" name="KVKPELLA" webDefaultLength="4" webInfo="Adatszolgáltatás az általános forgalmi adóról szóló 2007. évi CXXVII. törvény 129. §-a szerinti partnerellenőrzés eredményeiről" webName="KVKPELLA">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120002" name="Adatszolgáltató adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoszam" webLength="2" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C002A" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoazon" webLength="2" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001C004A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nev" webLength="8" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120003" name="Adatszolgáltatás jellemzői" wId="FG2">
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001A001A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C005A" label="Időszak (év, hónap)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="idoszak_ev" webLength="2" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" help="KVKPELLA_D_4.html" irids="3" mask="######" maxLength="6" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C003A" label="Hibásnak minősített adatszolgáltatás vonalkódja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vonalkod" webLength="3" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" help="KVKPELLA_D_3.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120003</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>101000</CalcId>
+            <Msg>[KVKPELL] Legalább egy importőrre vonatkozó KVKPELLM albizonylat kitöltése kötelező. (Hibakód=&lt;A010&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>101001</CalcId>
+            <CalcId>101002</CalcId>
+            <Msg>[KVKPELL] Az importőr adószáma / csoportazonosító száma és a külföldi azonosító száma csak egy KVKPELLM albizonylaton szerepelhet, kivéve ha az importőr adószáma / csoportazonosító száma mezőben csoportazonosító szám szerepel.  (Hibakód=&lt;A011&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>101003</CalcId>
+            <Msg>KVKPELL] A csoporttag adószáma csak egy KVKPELLM albizonylaton szerepelhet (Hibakód=&lt;A014&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>101004</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>8</CalcId>
+            <CalcId>9</CalcId>
+            <CalcId>10</CalcId>
+            <Msg>[Azonosítás] Az adatszolgáltatást benyújtó adószáma, az adatszolgáltatás benyújtó neve és az időszak kötelezően kitöltendő! (Hibakód=&lt;A001&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>3</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1037160/a003&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>5</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1037382/b006&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>6</CalcId>
+            <Msg>[Azonosítás] Ha az adatszolgáltatást benyújtó adószámának első kódkockájában 4,5,6,7,9-es szerepel, akkor az adatszolgáltatást benyújtó adóazonosító jelének is kitöltöttnek kell lennie. (Hibakód=&lt;A006&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>7</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1037378/b002&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>12</CalcId>
+            <Msg>[Adatszolgáltatás jellemzői] Hibás az adóhatóság által hibásnak minősített adatszolgáltatás vonalkódja. (Hibakód=&lt;A003&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="warning">
+            <CalcId>11</CalcId>
+            <Msg>[Adatszolgáltatás jellemzői] Figyelem! Csak akkor tölthető ki az adóhatóság által hibásnak minősített adatszolgáltatás vonalkódja, ha az előzőleg elektronikus úton, azonos időszakra benyújtott adatszolgáltatása hibás, melyről Ön az adóhatóságtól kiértesítő levelet kapott, és azt a hibát kívánja javítani jelen adatszolgáltatással. A kiértesítő levél "Adatszolgáltatás vonalkód" rovatából a bizonylattípus után megadott 10 jegyű számsort (a javítandó adatszolgáltatás vonalkódját) itt kell feltüntetni.  (Hibakód=&lt;A002&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="fatalerror">
+            <CalcId>13</CalcId>
+            <Msg>[Adatszolgáltatás jellemzői] Az időszak mezőben szereplő érték nem lehet korábbi, mint 2025. március hónap. (Hibakód=&lt;A004&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="fatalerror">
+            <CalcId>16</CalcId>
+            <Msg>[Adatszolgáltatás jellemzői] Az időszak mezőt év, hónap (ÉÉÉÉHH) formátumban kell kitölteni.  (Hibakód=&lt;A009&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>14</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1050912/w010&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>15</CalcId>
+            <Msg>[Azonosítás] A KVKPELLA főbizonylaton a "Partnerek száma M" megnevezésű mezőben szereplő számnak meg kell egyeznie a KVKPELLM albizonylatokból benyújtott/kitöltött példányok számával.   (Hibakód=&lt;1038287/A008&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+    </Form>
+    <Form id="KVKPELLM" name="KVKPELLM" webDefaultLength="4" webInfo="Adatszolgáltatás az általános forgalmi adóról szóló 2007. évi CXXVII. törvény 129. §-a szerinti partnerellenőrzés eredményeiről" webName="KVKPELLM">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="50MB" sum_size="50MB" rsize="52428800" rsum_size="52428800"/>
+            <ATTACHEMENT id="1" description="KVKPELL" required="0" min_count="0" max_count="1" file_extensions="PDF"/>
+        </Attachements>
+        <DynGroup chainId="120091">
+            <ButtonText name="add" value="900000"/>
+            <ButtonText name="remove" value="900001"/>
+            <ButtonText name="first" value="900002"/>
+            <ButtonText name="next" value="900003"/>
+            <ButtonText name="prev" value="900004"/>
+            <ButtonText name="last" value="900005"/>
+            <ButtonText name="n_element" value="900006"/>
+        </DynGroup>
+        <DynamicStructure id="120092" maxCount="60">
+            <PartIndex fgId="120092" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120039" name="Adatszolgáltató adata" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I2">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I2_IG1">
+                        <Field id="0A0001C001A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adatszolg_adoszam" webLength="2" wId="FG1_G1_I2_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I2_IG2">
+                        <Field id="0A0001C002A" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adatszolg_adoazon" webLength="2" wId="FG1_G1_I2_IG2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG1_G1_I2_IG3">
+                        <Field id="0A0001C003A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adatszolg_nev" webLength="8" wId="FG1_G1_I2_IG3_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="KVKPELLM_G_120040.html" fgroupType="NORMAL" id="120040" name="Importőr adatai" wId="FG2">
+            <Fid>0A0001D0001AA</Fid>
+            <Fid>0A0001D0002AA</Fid>
+            <Fid>0A0001D0003AA</Fid>
+            <Fid>0A0001D0004AA</Fid>
+            <Fid>0A0001D0005AA</Fid>
+            <Fid>0A0001D50000A</Fid>
+            <Fid>214</Fid>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG2_V1">
+                <Field id="0A0001D0001AA" label="Adószáma / csoportazonosító száma" labelPosition="TOP" mandatory="false" readonly="false" searcher="true" type="TEXT" vid="[M]A1" webLength="4" wId="FG2_V1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H2">
+                <Field id="0A0001D0002AA" label="Még nem rendelkezik adószámmal" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[M]A2" webLength="1" wId="FG2_H2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG2_V3">
+                <Field id="0A0001D0003AA" label="Külföldi azonosító száma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[M]A3" webLength="4" wId="FG2_V3_F1" calculated="false" default="false" irids="8" mask="##############################" maxLength="30" metaType="1"/>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG2_V4">
+                <Field id="0A0001D0004AA" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[M]A4" webLength="12" wId="FG2_V4_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG2_V5">
+                <Field id="0A0001D0005AA" label="EORI száma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[M]A5" webLength="4" wId="FG2_V5_F1" calculated="false" default="false" irids="5" mask="#################" maxLength="17" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG2_V6">
+                <Field id="0A0001D50000A" label="Csoporttag adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[M]A6" webLength="4" wId="FG2_V6_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="KVKPELLM_G_120049.html" fgroupType="NORMAL" id="120049" name="Partnerellenőrzés adatai" wId="FG3">
+            <Fid>120122</Fid>
+            <Fid>0A0001E0020AA</Fid>
+            <Fid>180</Fid>
+            <Fid>0A0001E0021AA</Fid>
+            <Fid>0A0001E0022AA</Fid>
+            <Fid>120123</Fid>
+            <Fid>0A0001E0030AA</Fid>
+            <Fid>0A0001E0031AA</Fid>
+            <Fid>0A0001E0032AA</Fid>
+            <Fid>0A0001E0033AA</Fid>
+            <Fid>0A0001E0034AA</Fid>
+            <Fid>0A0001E0035AA</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG3_G1_I1_IG1">
+                        <Field id="120122" label="Partnerellenőrzés értékelése " mandatory="false" readonly="false" searcher="false" style="text--size-16 text--bold" type="LABEL" webLength="12" wId="FG3_G1_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="0A0001E0020AA" label="Ki végezte a partnerellenőrzés értékelését?" labelGrid="3" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[M]A20" webLength="3" wId="FG3_G1_I1_IG2_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG3_G1_I1_IG3">
+                        <Field id="180" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="partner_ertekelese" webLength="6" wId="FG3_G1_I1_IG3_F1" calculated="true" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG3_V2">
+                <Field id="0A0001E0021AA" label="A megbízottam neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[M]A21" webLength="12" wId="FG3_V2_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG3_V3">
+                <Field id="0A0001E0022AA" label="A megbízottam adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[M]A22" webLength="4" wId="FG3_V3_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G4">
+                <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG3_G4_V1">
+                    <Field id="120123" label="Partnerellenőrzés elemei" mandatory="false" readonly="false" searcher="false" style="text--size-16 text--bold" type="LABEL" webLength="12" wId="FG3_G4_V1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                </Layout>
+            </Layout>
+            <Layout grid="5" longLabel="false" type="VERTICAL" wId="FG3_V5">
+                <Field id="0A0001E0030AA" label="Megvizsgáltam a NAV által megadott kockázati információkat" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[M]A30" webLength="5" wId="FG3_V5_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+            </Layout>
+            <Layout grid="5" longLabel="false" type="VERTICAL" wId="FG3_V6">
+                <Field id="0A0001E0031AA" label="Használtam nyilvános céginformációs adatbázist" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[M]A31" webLength="5" wId="FG3_V6_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+            </Layout>
+            <Layout grid="5" longLabel="false" type="VERTICAL" wId="FG3_V7">
+                <Field id="0A0001E0032AA" label="Használtam nyilvános kockázati adatbázist" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[M]A32" webLength="5" wId="FG3_V7_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+            </Layout>
+            <Layout grid="5" longLabel="false" type="VERTICAL" wId="FG3_V8">
+                <Field id="0A0001E0033AA" label="Birtokomban van az importáló aláírási címpéldánya" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[M]A33" webLength="5" wId="FG3_V8_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+            </Layout>
+            <Layout grid="5" longLabel="false" type="VERTICAL" wId="FG3_V9">
+                <Field id="0A0001E0034AA" label="Birtokomban van az importáló cégkivonata" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[M]A34" webLength="5" wId="FG3_V9_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+            </Layout>
+            <Layout grid="5" longLabel="false" type="VERTICAL" wId="FG3_V10">
+                <Field id="0A0001E0035AA" label="Birtokomban van az importáló vezető tisztségviselő  személyazonosításra alkalmas okmányának másolata" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[M]A35" webLength="5" wId="FG3_V10_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="4" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="KVKPELLM_G_120048.html" fgroupType="NORMAL" id="120048" name="Nyilatkozat az adólevonási jog engedményezéséről" wId="FG4">
+            <Fid>0C0001C001A</Fid>
+            <Fid>0C0001C002A</Fid>
+            <Fid>0C0001C0006AA</Fid>
+            <Layout type="HORIZONTAL" wId="FG4_H1">
+                <Field id="0C0001C001A" label="A partnerellenőrzés eredménye alapján az adólevonási jog engedményezésre kerül" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[02]A1" webLength="1" wId="FG4_H1_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG4_H2">
+                <Field id="0C0001C002A" label="A partnerellenőrzés eredménye alapján az adólevonási jog nem kerül engedményezésre" labelPosition="RIGHT" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="[02]A2" webLength="1" wId="FG4_H2_F1" calculated="false" default="false" irids="9" metaType="4"/>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG4_V3">
+                <Field id="0C0001C0006AA" label="az alábbi ok(ok)ból:" labelPosition="TOP" mandatory="false" readonly="false" rows="10" searcher="false" type="TEXTAREA" vid="[02]A6" webLength="12" calculated="false" default="false" irids="8" maxLength="2000" metaType="1">
+                    <TextareaFid>0C0001C0007AA</TextareaFid>
+                    <TextareaFid>0C0001C0008AA</TextareaFid>
+                    <TextareaFid>0C0001C0009AA</TextareaFid>
+                    <TextareaFid>0C0001C0010AA</TextareaFid>
+                    <TextareaFid>0C0001C0011AA</TextareaFid>
+                    <TextareaFid>0C0001C0012AA</TextareaFid>
+                    <TextareaFid>0C0001C0013AA</TextareaFid>
+                    <TextareaFid>0C0001C0014AA</TextareaFid>
+                    <TextareaFid>0C0001C0015AA</TextareaFid>
+                    <TextareaFid>0C0001C0016AA</TextareaFid>
+                    <TextareaFid>0C0001C0017AA</TextareaFid>
+                    <TextareaFid>0C0001C0018AA</TextareaFid>
+                    <TextareaFid>0C0001C0019AA</TextareaFid>
+                    <TextareaFid>0C0001C0020AA</TextareaFid>
+                    <TextareaFid>0C0001C0021AA</TextareaFid>
+                    <TextareaFid>0C0001C0022AA</TextareaFid>
+                    <TextareaFid>0C0001C0023AA</TextareaFid>
+                    <TextareaFid>0C0001C0024AA</TextareaFid>
+                    <TextareaFid>0C0001C0025AA</TextareaFid>
+                    <TextareaFid>0C0001C0026AA</TextareaFid>
+                    <TextareaFid>0C0001C0027AA</TextareaFid>
+                    <TextareaFid>0C0001C0028AA</TextareaFid>
+                    <TextareaFid>0C0001C0029AA</TextareaFid>
+                    <TextareaFid>0C0001C0030AA</TextareaFid>
+                </Field>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="true" index="5" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120078" name="Helyesbítés - Törlés jelölése" wId="FG5">
+            <Fid>0A0001F0040AA</Fid>
+            <Fid>0A0001F0041AA</Fid>
+            <Layout grid="5" longLabel="false" type="VERTICAL" wId="FG5_V1">
+                <Field id="0A0001F0040AA" label="Jelölje H-val, ha az adatszolgáltatása adózói javításnak (helyesbítésnek) minősül" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[M]A40" webLength="5" wId="FG5_V1_F1" calculated="false" default="false" dynList="false" help="KVKPELLM_D_178.html" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="3"/>
+            </Layout>
+            <Layout grid="5" longLabel="false" type="VERTICAL" wId="FG5_V2">
+                <Field id="0A0001F0041AA" label="Jelölje T-vel, ha az importőrrel kapcsolatosan adatszolgáltatási kötelezettség nem terhelte (Törlés)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[M]A41" webLength="5" wId="FG5_V2_F1" calculated="false" default="false" dynList="false" help="KVKPELLM_D_179.html" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="4"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120091" chainView="VERTICAL" defaultGroup="true" index="3" maxCount="20" nextId="120130" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120092" name="Nyilatkozat az azonosított kockázatokról" wId="FG6">
+            <Fid>0BXXXXC0001AA</Fid>
+            <Fid>0BXXXXC0011AA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout grid="6" longLabel="false" type="VERTICAL" wId="FG6_V1">
+                <Field id="0BXXXXC0001AA" label="Kockázat" labelPosition="TOP" mandatory="false" readonly="false" rows="4" searcher="false" type="TEXTAREA" vid="[01]A1" webLength="6" calculated="false" default="false" irids="8" maxLength="160" metaType="1">
+                    <TextareaFid>0BXXXXC0002AA</TextareaFid>
+                </Field>
+            </Layout>
+            <Layout grid="6" longLabel="false" type="VERTICAL" wId="FG6_V2">
+                <Field id="0BXXXXC0011AA" label="Megszűntetésre tett intézkedés (ha van)" labelPosition="TOP" mandatory="false" readonly="false" rows="4" searcher="false" type="TEXTAREA" vid="[01]A11" webLength="6" calculated="false" default="false" irids="8" maxLength="320" metaType="1">
+                    <TextareaFid>0BXXXXC0012AA</TextareaFid>
+                    <TextareaFid>0BXXXXC0013AA</TextareaFid>
+                    <TextareaFid>0BXXXXC0014AA</TextareaFid>
+                </Field>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120091" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="20" nextId="120131" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120130" name="B" wId="FG7">
+            <Fid>0BXXXXD0021AA</Fid>
+            <Fid>0BXXXXD0031AA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout grid="6" longLabel="false" type="VERTICAL" wId="FG7_V1">
+                <Field id="0BXXXXD0021AA" label="Kockázat" labelPosition="TOP" mandatory="false" readonly="false" rows="4" searcher="false" type="TEXTAREA" vid="[01]A21" webLength="6" calculated="false" default="false" irids="8" maxLength="160" metaType="1">
+                    <TextareaFid>0BXXXXD0022AA</TextareaFid>
+                </Field>
+            </Layout>
+            <Layout grid="6" longLabel="false" type="VERTICAL" wId="FG7_V2">
+                <Field id="0BXXXXD0031AA" label="Megszűntetésre tett intézkedés (ha van)" labelPosition="TOP" mandatory="false" readonly="false" rows="4" searcher="false" type="TEXTAREA" vid="[01]A31" webLength="6" calculated="false" default="false" irids="8" maxLength="320" metaType="1">
+                    <TextareaFid>0BXXXXD0032AA</TextareaFid>
+                    <TextareaFid>0BXXXXD0033AA</TextareaFid>
+                    <TextareaFid>0BXXXXD0034AA</TextareaFid>
+                </Field>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120091" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="20" nextId="120092" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120131" name="C" wId="FG8">
+            <Fid>0BXXXXE0041AA</Fid>
+            <Fid>0BXXXXE0051AA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout grid="6" longLabel="false" type="VERTICAL" wId="FG8_V1">
+                <Field id="0BXXXXE0041AA" label="Kockázat" labelPosition="TOP" mandatory="false" readonly="false" rows="4" searcher="false" type="TEXTAREA" vid="[01]A41" webLength="6" calculated="false" default="false" irids="8" maxLength="160" metaType="1">
+                    <TextareaFid>0BXXXXE0042AA</TextareaFid>
+                </Field>
+            </Layout>
+            <Layout grid="6" longLabel="false" type="VERTICAL" wId="FG8_V2">
+                <Field id="0BXXXXE0051AA" label="Megszűntetésre tett intézkedés (ha van)" labelPosition="TOP" mandatory="false" readonly="false" rows="4" searcher="false" type="TEXTAREA" vid="[01]A51" webLength="6" calculated="false" default="false" irids="8" maxLength="320" metaType="1">
+                    <TextareaFid>0BXXXXE0052AA</TextareaFid>
+                    <TextareaFid>0BXXXXE0053AA</TextareaFid>
+                    <TextareaFid>0BXXXXE0054AA</TextareaFid>
+                </Field>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="12" id="120122" style="text--size-16 text--bold" label="Partnerellenőrzés értékelése "/>
+        <GuiLabel grid="12" id="120123" style="text--size-16 text--bold" label="Partnerellenőrzés elemei"/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="Új kockázat hozzáadása"/>
+                <Text id="900001" value="Kockázat törlése"/>
+                <Text id="900002" value="Első kockázat"/>
+                <Text id="900003" value="Következő kockázat"/>
+                <Text id="900004" value="Előző kockázat"/>
+                <Text id="900005" value="Utolsó kockázat"/>
+                <Text id="900006" value="Sorszám x. kockázat"/>
+            </Language>
+        </Languages>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120038" leaf="true" name="Importőr partnerellenőrzésének adatai" parentId="ROOT_MENUITEM" pos="1" type="CSEMPE" wizard="false">
+                    <FieldGroupId>120039</FieldGroupId>
+                    <FieldGroupId>120040</FieldGroupId>
+                    <FieldGroupId>120049</FieldGroupId>
+                    <FieldGroupId>120092</FieldGroupId>
+                    <FieldGroupId>120048</FieldGroupId>
+                    <FieldGroupId>120078</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120038"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>77</CalcId>
+            <CalcId>62</CalcId>
+            <CalcId>29</CalcId>
+            <CalcId>53</CalcId>
+            <Msg>[KVKPELLM] "A partnerellenőrzés eredménye alapján az adólevonási jog engedményezésre kerül", vagy "A partnerellenőrzés eredménye alapján az adólevonási jog nem kerül engedményezésre az alábbi ok(ok)ból" mezők közül az egyik kötelezően kitöltendő, kivéve, ha a helyesbítés és a törlés mezők egyszerre kitöltöttek, ebben az esetben a "A partnerellenőrzés eredménye alapján az adólevonási jog engedményezésre kerül" és "A partnerellenőrzés eredménye alapján az adólevonási jog nem kerül engedményezésre az alábbi ok(ok)ból" mezők üresek.    (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="warning">
+            <CalcId>76</CalcId>
+            <CalcId>101005</CalcId>
+            <Msg>[KVKPELLM] Ha a helyesbítés és a törlés mezők egyszerre kitöltöttek, ebben az esetben a "Nyilatkozat az azonosított kockázatokról" mező csoportban szereplő mezők üresek. (Hibakód=&lt;M037&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="warning">
+            <CalcId>72</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>101006</CalcId>
+            <CalcId>11</CalcId>
+            <CalcId>13</CalcId>
+            <CalcId>12</CalcId>
+            <CalcId>10</CalcId>
+            <Msg>[KVKPELLM] Az importőr adószáma / csoportazonosító száma, importőr neve és importőr EORI száma kötelezően kitöltendő, kivéve ha az importőr még nem rendelkezik adószámmal kódkocka jelölt, ebben az esetben az importőr neve és az importőr külföldi azonosító száma kötelezően kitöltendő, az EORI szám kitölthető. Csoportos áfa alanyok esetén az importőr adószáma / csoportazonosító száma és az importőr neve kötelezően kitöltendő, az EORI szám kitölthető. (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="warning">
+            <CalcId>78</CalcId>
+            <CalcId>55</CalcId>
+            <Msg>[KVKPELLM] Ha az importőr még nem rendelkezik adószámmal kódkocka üres, akkor a külföldi azonosító száma mező nem tölthető ki. (Hibakód=&lt;M030&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="warning">
+            <CalcId>80</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>64</CalcId>
+            <CalcId>65</CalcId>
+            <CalcId>66</CalcId>
+            <Msg>[KVKPELLM] Ha a helyesbítés és a törlés mezők egyszerre kitöltöttek, ebben az esetben a "Partnerellenőrzés értékelése" mező csoportban szereplő mezők üresek.  (Hibakód=&lt;M036&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="warning">
+            <CalcId>83</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>86</CalcId>
+            <CalcId>87</CalcId>
+            <CalcId>88</CalcId>
+            <CalcId>20</CalcId>
+            <CalcId>47</CalcId>
+            <CalcId>21</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>22</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>23</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>24</CalcId>
+            <CalcId>51</CalcId>
+            <CalcId>25</CalcId>
+            <CalcId>52</CalcId>
+            <Msg>[KVKPELLM] A "Partnerellenőrzés elemei" mező csoport minden mezője kötelezően kitöltendő Igen vagy Nem értékkel, kivéve, ha a helyesbítés és a törlés mezők egyszerre kitöltöttek, ebben az esetben a "Partnerellenőrzés elemei" mező csoportban szereplő mezők üresek.   (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="warning">
+            <CalcId>71</CalcId>
+            <CalcId>68</CalcId>
+            <CalcId>56</CalcId>
+            <CalcId>57</CalcId>
+            <Msg>[KVKPELLM] Ha a "Ki végezte a partnerellenőrzés értékelését?" mező értéke 1 - saját partnerellenőrzést végeztem, belső erőforrással oldottam meg, akkor a megbízott neve és a megbízott adószáma mezők nem tölthetők ki.  (Hibakód=&lt;M031&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="warning">
+            <CalcId>70</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <CalcId>46</CalcId>
+            <Msg>[KVKPELLM] Ha "A partnerellenőrzés eredménye alapján az adólevonási jog engedményezésre kerül" mező kitöltött, akkor az ok(ok) feltüntetésére kialakított mező üres.  (Hibakód=&lt;M029&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>101007</CalcId>
+            <Msg>[KVKPELLM] A "Nyilatkozat az azonosított kockázatokról" mezőcsoportban új kockázat akkor tüntethető fel, ha az előző kitöltésre került. (Hibakód=&lt;M025&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>101008</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>7</CalcId>
+            <CalcId>8</CalcId>
+            <CalcId>38</CalcId>
+            <Msg>[KVKPELLM] Az A és M főlapon az adatszolgáltató adószámának, adóazonosító jelének (ha kitöltött) és nevének azonosnak kell lenni. (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>35</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be. (Hibakód=&lt;1037237/a003&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>36</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;1037454/b002&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>37</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;1037458/b006&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="fatalerror">
+            <CalcId>5</CalcId>
+            <Msg>[KVKPELLM] Az Ön által feltüntetett importőr adószáma / csoportazonosító száma hibás.  (Hibakód=&lt;M015&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="fatalerror">
+            <CalcId>32</CalcId>
+            <Msg>[KVKPELLM] Az importőr adószáma / csoportazonosító száma nem lehet azonos az adatszolgáltató adószámával. (Hibakód=&lt;M018&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="fatalerror">
+            <CalcId>102</CalcId>
+            <Msg>[KVKPELLM] Ha a csoporttag adószáma kitöltött, akkor az importőr adószáma / csoportazonosító számát is ki kell tölteni.  (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>91</CalcId>
+            <CalcId>94</CalcId>
+            <CalcId>95</CalcId>
+            <CalcId>90</CalcId>
+            <Msg>[KVKPELLM] Az importőr neve nem írható felül, ha az importőr adószáma / csoportazonosító száma mezőhöz tartozó Kereső alkalmazás használatával kerül kitöltésre.     (Hibakód=&lt;M046&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="warning">
+            <CalcId>104</CalcId>
+            <Msg>[KVKPELLM] Ha az importőr adószáma / csoportazonosító száma mezőben áfa csoportazonosító szám kerül feltüntetésre, akkor legalább három KVKPELLM albizonylatot szükséges kitölteni ugyanazzal az áfa csoportazonosító számmal. Egy KVKPELLM albizonylat esetén a csoportazonosító számot ki kell tölteni, a csoporttag adószáma mező üres, a többinél a csoportazonosító szám feltüntetése mellett szükséges kitölteni a csoporttagok adószámát is.    (Hibakód=&lt;M047&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="fatalerror">
+            <CalcId>96</CalcId>
+            <Msg>[KVKPELLM] Az importőr adószáma / csoportazonosító száma nem lehet azonos a csoporttag adószámával. (Hibakód=&lt;M040&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="fatalerror">
+            <CalcId>98</CalcId>
+            <Msg>[KVKPELLM] Az Ön által feltüntetett csoporttag adószáma hibás.  (Hibakód=&lt;M041&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="fatalerror">
+            <CalcId>101</CalcId>
+            <Msg>[KVKPELLM] A csoporttag adószáma nem lehet azonos az adatszolgáltató adószámával. (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="fatalerror">
+            <CalcId>105</CalcId>
+            <Msg>[KVKPELLM] A csoportazonosító számot az importőr adószáma / csoportazonosító száma mezőben szükséges feltüntetni. (Hibakód=&lt;M048&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>14</CalcId>
+            <Msg>[KVKPELLM] A "Ki végezte a partnerellenőrzés értékelését?" mező értéke csak üres, 1 = saját partnerellenőrzést végeztem, belső erőforrással oldottam meg, 2 = szakértő segítségét vettem igénybe a partnerellenőrzés értékelése során lehet.  (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="warning">
+            <CalcId>19</CalcId>
+            <Msg>[KVKPELLM] Kérjük, a megbizott nevének és adószámának feltüntetését, ha rendelkezik belföldi adószámmal. (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="fatalerror">
+            <CalcId>31</CalcId>
+            <Msg>[KVKPELLM] Az Ön által feltüntetett megbízott adószáma hibás.  (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="fatalerror">
+            <CalcId>33</CalcId>
+            <Msg>[KVKPELLM] A megbízott adószáma nem lehet azonos az adatszolgáltató adószámával. (Hibakód=&lt;M019&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="fatalerror">
+            <CalcId>100</CalcId>
+            <Msg>[KVKPELLM] A megbízott adószáma nem lehet azonos a csoporttag adószámával. (Hibakód=&lt;M042&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>34</CalcId>
+            <Msg>[KVKPELLM] Az importőr adószáma / csoportazonosító száma nem lehet azonos a megbízott adószámával. (Hibakód=&lt;M020&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="fatalerror">
+            <CalcId>15</CalcId>
+            <Msg>[KVKPELLM] A "Megvizsgáltam a NAV által megadott kockázati információkat" mező értéke Igen, Nem vagy üres lehet.  (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="fatalerror">
+            <CalcId>16</CalcId>
+            <Msg>[KVKPELLM] A "Használtam nyilvános céginformációs adatbázist" mező értéke Igen, Nem vagy üres lehet.    (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="fatalerror">
+            <CalcId>39</CalcId>
+            <Msg>[KVKPELLM] A "Használtam nyilvános kockázati adatbázist" mező értéke Igen, Nem vagy üres lehet.   (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="fatalerror">
+            <CalcId>17</CalcId>
+            <Msg>[KVKPELLM] A "Birtokomban van az importáló aláírási címpéldánya" mező értéke Igen, Nem vagy üres lehet.     (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="fatalerror">
+            <CalcId>40</CalcId>
+            <Msg>[KVKPELLM] A "Birtokomban van az importáló cégkivonata" mező értéke Igen, Nem vagy üres lehet.  (Hibakód=&lt;M023&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="fatalerror">
+            <CalcId>18</CalcId>
+            <Msg>[KVKPELLM] A "Birtokomban van az importáló vezető tisztségviselő személyazonosításra alkalmas okmányának másolata" mező értéke Igen, Nem vagy üres lehet.    (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>26</CalcId>
+            <Msg>[KVKPELLM] A "Jelölje H-val, ha az adatszolgáltatása adózói javításnak (helyesbítésnek) minősül" mező értéke üres vagy H lehet.    (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="fatalerror">
+            <CalcId>28</CalcId>
+            <Msg>[KVKPELLM] A "Jelölje T-vel, ha az importőrrel kapcsolatosan adatszolgáltatási kötelezettség nem terhelte (Csak helyesbítés esetén tölthető ki!)" mező értéke T, akkor a "Jelölje H-val, ha az adatszolgáltatása adózói javításnak (helyesbítésnek) minősül" értéke H.   (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>27</CalcId>
+            <Msg>[KVKPELLM] A "Jelölje T-vel, ha az importőrrel kapcsolatosan adatszolgáltatási kötelezettség nem terhelte (Csak helyesbítés esetén tölthető ki!)" mező értéke csak üres vagy T lehet.    (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="error">
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>58</CalcId>
+            <Msg>[KVKPELLM] A "Nyilatkozat az azonosított kockázatokról" mezőcsoporthoz tartozó sorokat folyamatosan kell kitölteni. (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>59</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>61</CalcId>
+            <Msg>[KVKPELLM] Ha a "Nyilatkozat az azonosított kockázatokról" mezőcsoportban a kockázat megszüntetésére tett intézkedés kitöltött, akkor a kockázatot is ki kell tölteni. Ha a kockázat kitöltött, a megszüntetésére tett intézkedést nem kötelező kitölteni. (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="fatalerror">
+            <CalcId>30</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <CalcId>54</CalcId>
+            <Msg>[KVKPELLM] Ha "A partnerellenőrzés eredménye alapján az adólevonási jog nem kerül engedményezésre az alábbi ok(ok)ból" kódkocka kitöltött, akkor az okot is szükséges kitölteni, kivéve, ha a helyesbítés és a törlés mezők egyszerre kitöltöttek, ebben az esetben az okok feltüntetésére kialakított mező is üres.   (Hibakód=&lt;M014&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <CalcId>45</CalcId>
+            <Msg>[KVKPELLM] A "Nyilatkozat az adólevonási jog engedményezéséről" mezőcsoporthoz tartozó, okokat tartalmazó mezőket folyamatosan kell kitölteni. (Hibakód=&lt;M026&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="error">
+            <CalcId>43</CalcId>
+            <Msg>[KVKPELLM] A "Nyilatkozat az azonosított kockázatokról" dinamikus lapokat folyamatos sorszámozással kell ellátni. (Hibakód=&lt;M024&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120039</SearchFieldGroupId>
+        <SearchFieldGroupId>120040</SearchFieldGroupId>
+        <SearchFieldGroupId>120049</SearchFieldGroupId>
+        <SearchFieldGroupId>120048</SearchFieldGroupId>
+        <SearchFieldGroupId>120078</SearchFieldGroupId>
+        <SearchFieldGroupId>120092</SearchFieldGroupId>
+        <SearchFieldGroupId>120092</SearchFieldGroupId>
+        <SearchFieldGroupId>120092</SearchFieldGroupId>
+        <SearchWidget id="1" searchBindingType="FIELDGROUP" searchInterruptible="true" searchWidgetBinding="120040" szakrendszerType="ANYK" widgetType="TORZSADATOK">
+            <Search dojoType="Textbox" fid="0A0001D0001AA" label="Importőr adószáma" name="ASZ" normalizedName="asz" required="true" type="INPUT" searcher="true" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <SearchResult defaultViewType="TITLE" resultCopyType="BINDING" showResultType="NONE">
+                <ResultBinding defaultOrder="true" fid="0A0001D0005AA" label="" name="VPID" orderType="ASC" showType="SHOW"/>
+                <ResultBinding defaultOrder="false" fid="214" label="" name="Adózó neve" orderType="ASC" showType="SHOW"/>
+            </SearchResult>
+            <SearchViewType>FORM</SearchViewType>
+        </SearchWidget>
+        <ValuesList id="-1422229055" index="1">
+            <List>1=saját partnerellenőrzést végeztem, belső erőforrással oldottam meg</List>
+            <List>2=szakértő segítségét vettem igénybe a partnerellenőrzés értékelése során</List>
+            <Value>1</Value>
+            <Value>2</Value>
+        </ValuesList>
+        <ValuesList id="-1203541369" index="2">
+            <List>I=Igen</List>
+            <List>N=Nem</List>
+            <Value>I</Value>
+            <Value>N</Value>
+        </ValuesList>
+        <ValuesList id="2304" index="3">
+            <List>H</List>
+            <Value>H</Value>
+        </ValuesList>
+        <ValuesList id="2688" index="4">
+            <List>T</List>
+            <Value>T</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
